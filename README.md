@@ -4,7 +4,7 @@ Sou estudante de **Ciência da Computação** na **Universidade Braz Cubas** e p
 
 ### 🚀 Sobre mim
 
-*   🌱 Atualmente cursando o **3º semestre** da faculdade.
+*   🌱 Atualmente cursando o **4º semestre** da faculdade.
 *   💻 Focado em aprender **Java** e lógica de programação voltada a objetos.
 *   ☁️ Participando do programa **Santander Academy** focado em **AWS Cloud Foundations**.
 *   ⚙️ Desenvolvendo projetos práticos, como sistemas de E-commerce integrados com **PostgreSQL**.
